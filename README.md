@@ -1,5 +1,7 @@
 # Blade Light
-Rampage Blade Plus **KB-R28** için Türkçe Windows aydınlatma uygulaması.
+Rampage Blade Plus **KB-R28** için Türkçe, açık kaynak Windows aydınlatma uygulaması.
+
+**Rampage Blade Plus KB-R28 modelinde kullanıcı tarafından test edildi ve çalıştığı doğrulandı.**
 
 [**EXE indir**](https://github.com/ensardemircan/BladeLight/releases/latest) · [Hata bildir](https://github.com/ensardemircan/BladeLight/issues/new/choose) · [Değişiklikler](CHANGELOG.md)
 
@@ -54,5 +56,5 @@ Betik Windows .NET Framework `Framework64\v4.0.30319\csc.exe` derleyicisini kull
 | Derle_BladeLight.ps1 | Derleme betiği |
 
 ## Katkı ve lisans
-[Katkı yönergeleri](CONTRIBUTING.md) · [Lisans durumu](LICENSE-NOTICE.md).
-Yeni bir açık kaynak lisansı atanmadı; public görünürlük tek başına genel yeniden dağıtım izni değildir.
+[Katkı yönergeleri](CONTRIBUTING.md) · [MIT lisansı](LICENSE).
+Proje MIT lisansı altında açık kaynak olarak yayımlanır.

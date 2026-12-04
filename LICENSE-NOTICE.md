@@ -1,5 +1,5 @@
-# Lisans durumu
+# Lisans
 
-Bu depoya sağlanan kaynak paketinde bir LICENSE dosyası bulunmuyordu. Hak sahibi tarafından açıkça seçilmiş bir lisans olmadan MIT veya başka bir lisans atanmadı.
+Blade Light, [MIT lisansı](LICENSE) altında yayımlanan açık kaynak bir projedir.
 
-Depo herkese görünürdür; kullanım, değişiklik ve yeniden dağıtım hakları için hak sahibinin belirleyeceği lisans geçerlidir. Rampage ve ilgili ürün adları kendi sahiplerine aittir. Bu proje üreticinin resmî yazılımı olarak sunulmaz.
+Rampage ve ilgili ürün adları kendi sahiplerine aittir. Bu bağımsız proje üreticinin resmî yazılımı değildir.

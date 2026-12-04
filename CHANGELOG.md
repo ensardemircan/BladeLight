@@ -9,4 +9,10 @@ Sağlanan kaynak kodu ve uygulama yayımlandı. Sürüm numarası kaynak Assembl
 - Klavye önizlemesi ve USB tarama.
 - Kaynaklar, derleme betiği, Windows derleme akışı ve EXE doğrulama özeti.
 
-Bu yayın kapsamında fiziksel cihaz testi yapılmadı; donanım testi sonucu iddiası yoktur.
+Rampage Blade Plus KB-R28 modelinde kullanıcı tarafından test edildi ve çalıştığı doğrulandı.
+
+## Belge güncellemesi
+
+- MIT açık kaynak lisansı eklendi.
+- Kullanıcının KB-R28 üzerinde gerçekleştirdiği test sonucu belgelendi.
+

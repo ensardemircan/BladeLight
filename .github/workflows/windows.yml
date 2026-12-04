@@ -1,0 +1,27 @@
+name: Windows build
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-2025
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build Windows application
+        shell: powershell
+        run: .\Derle_BladeLight.ps1
+      - name: Compute build digest
+        shell: powershell
+        run: |
+          $digest = (Get-FileHash .\BladeLight.exe -Algorithm SHA256).Hash
+          "$digest  BladeLight.exe" | Out-File SHA256SUMS-build.txt -Encoding ascii
+      - uses: actions/upload-artifact@v4
+        with:
+          name: BladeLight-windows-build
+          path: |
+            BladeLight.exe
+            SHA256SUMS-build.txt
